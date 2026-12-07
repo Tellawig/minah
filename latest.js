@@ -1,6 +1,187 @@
 window.LATEST = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "id": "eur-485721",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "University Project Assistant (Doctorate/Ph.D.)",
+   "org": "Johannes Kepler University",
+   "place": "Austria",
+   "field": "Computer science",
+   "posted": "2026-12-07",
+   "deadline": "2027-01-17",
+   "url": "https://euraxess.ec.europa.eu/jobs/485721",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "eur-485722",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "MSCA PhD Vacancy at UWB for INTELLASE Doctoral Network Project (DC2) “Analysis of Thermo-Physical Processes and Properties During Pulsed Laser Interaction with Material Surfaces”",
+   "org": "University of West Bohemia",
+   "place": "Czech Republic",
+   "field": "Engineering",
+   "posted": "2026-12-07",
+   "deadline": "2027-01-31",
+   "url": "https://euraxess.ec.europa.eu/jobs/485722",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "eur-485716",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_2026",
+   "org": "Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa",
+   "place": "Portugal",
+   "field": "Geography",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-22",
+   "url": "https://euraxess.ec.europa.eu/jobs/485716",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "cnrs-UMR5558-NATARB-120",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD student (M/F) position on the role of different mutation types in the divergence of two songbird genomes and in gene regulatory evolution during speciation",
+   "org": "Laboratoire de Biométrie et Biologie Evolutive",
+   "place": "VILLEURBANNE, Rhône, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx?lang=EN",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "cnrs-UMR5553-PHICHO-012",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD position on an Earth Observation-Based Approach to Assessing Long-Term Trends in the Ecological Condition of Natura 2000 Grasslands across Europe (M/F)",
+   "org": "Laboratoire d'Écologie Alpine",
+   "place": "GRENOBLE, Isère, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5553-PHICHO-012/Default.aspx?lang=EN",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "cnrs-UMR7648-ALEALV-006",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD candidate on modeling of the plasma–wall interaction for electric propulsion (M/F)",
+   "org": "Laboratoire de Physique des Plasmas",
+   "place": "PALAISEAU, Essonne, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx?lang=EN",
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "cnrs-UMR7030-KAIKLA-001",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "Phd student M/F : Scalable Smart-Contract Verification by Guided Reduction",
+   "org": "Laboratoire d'Informatique de Paris-Nord",
+   "place": "VILLETANEUSE, Seine-Saint-Denis, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7030-KAIKLA-001/Default.aspx?lang=EN",
+   "seen": "2026-12-07"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Hosts include Imperial College London and IDIBAPS Barcelona",
+   "place": "Europe",
+   "field": "Life sciences",
+   "posted": "",
+   "deadline": "2027-01-10",
+   "id": "li-mediculous-remedy",
+   "title": "MEDIculous REMeDy (MSCA Doctoral Network) — fully funded 3-year PhD positions in diabetes, metabolic disease and precision medicine",
+   "added": "2026-11-13",
+   "url": "https://www.linkedin.com/company/mediculous-remedy/posts/",
+   "how": {
+    "ar": "اختر المشروع (DC) الذي يناسبك من منشورات الشبكة، ثم قدّم عبر بوابة التقديم الخاصة بالشبكة المذكورة في كل منشور. تنطبق قاعدة التنقل في برامج ماري كوري.",
+    "en": "Pick the project (DC) that fits you from the network's posts, then apply through the network's application portal linked in each post. The MSCA mobility rule applies."
+   },
+   "seen": "2026-12-07"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Sorbonne Université — Institut de Biologie Paris-Seine",
+   "place": "France",
+   "field": "Plant biology",
+   "posted": "",
+   "deadline": "",
+   "id": "li-sorbonne-sunflower",
+   "title": "PhD Position: Molecular and epigenetic basis of maternal environmental memory in sunflower seeds",
+   "added": "2026-11-13",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526655210304241664/",
+   "how": {
+    "ar": "أرسل سيرة ذاتية مفصلة، رسالة دافع، وبيانات اثنين من المعرّفين إلى البريد المذكور في الإعلان. يشترط ماجستير في بيولوجيا النبات أو البيولوجيا الجزيئية أو مجال قريب.",
+    "en": "Send a detailed CV, a cover letter and the contact details of two referees to the address in the call. A master's in plant biology, molecular biology or a related field is required."
+   },
+   "seen": "2026-12-07"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Esade Business School — Institute for Social Innovation",
+   "place": "Spain",
+   "field": "Management",
+   "posted": "",
+   "deadline": "2027-01-22",
+   "id": "li-esade-phd-management",
+   "title": "Fully funded PhD in Management — social, environmental and political change (2027 intake)",
+   "added": "2026-11-13",
+   "url": "https://www.esade.edu/research-programmes/en",
+   "how": {
+    "ar": "قدّم عبر صفحة برامج البحث في Esade. البرنامج خمس سنوات (سنتان ماجستير بحثي ثم ثلاث سنوات دكتوراه) مع إعفاء كامل من الرسوم وراتب معيشة.",
+    "en": "Apply through Esade's research programmes page. The programme lasts five years (a two-year MRes, then three years of PhD) with full tuition and a living stipend."
+   },
+   "seen": "2026-12-07"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "University of Zurich — Faculty of Law",
+   "place": "Switzerland",
+   "field": "Law",
+   "posted": "",
+   "deadline": "2026-12-18",
+   "id": "li-uzh-insurance-soft-law",
+   "title": "PhD Position in Law — Keeping Insurance Soft Law Soft (SNSF project)",
+   "added": "2026-11-13",
+   "url": "https://www.linkedin.com/company/clds-uzh/posts/",
+   "how": {
+    "ar": "أرسل طلبك كملف PDF بالبريد الإلكتروني إلى عنوان الكرسي المذكور في الإعلان، ويضم: رسالة دافع، سيرة ذاتية، الشهادات وكشوف العلامات، ورسالتي توصية.",
+    "en": "Email your application as a PDF to the chair's address in the call, including a motivation letter, CV, academic credentials and transcripts, and two reference letters."
+   },
+   "seen": "2026-12-07"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Geneva Graduate Institute — CCDP",
+   "place": "Switzerland",
+   "field": "Political science",
+   "posted": "",
+   "deadline": "2027-01-14",
+   "id": "li-geneva-land-civil-war",
+   "title": "Doctoral Researcher — Land, Civil War and Political Order in the Middle East (SNSF project, fieldwork in Lebanon)",
+   "added": "2026-11-13",
+   "url": "https://www.graduateinstitute.ch/",
+   "how": {
+    "ar": "قدّم عبر نظام القبول في برنامج الدكتوراه بالمعهد (العلاقات الدولية / العلوم السياسية)، واذكر في رسالة الدافع أنك مهتم بهذا المقعد البحثي.",
+    "en": "Apply through the Institute's PhD admissions process (International Relations / Political Science) and state your interest in this research position in your motivation letter."
+   },
+   "seen": "2026-12-07"
+  },
   {
    "id": "eur-485622",
    "source": "euraxess",
@@ -441,97 +622,6 @@ window.LATEST = {
    "posted": "2026-12-05",
    "deadline": "2027-01-14",
    "url": "https://euraxess.ec.europa.eu/jobs/485500",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-parma-youth-academies-2027",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PARMA YOUTH ACADEMIES 2027",
-   "org": "University of Parma",
-   "place": "Italy",
-   "field": "",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/parma-youth-academies-2027",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-maynooth-university-school-nursing-phd-doctoral-prize-part-time",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Maynooth University School of Nursing - PhD Doctoral Prize (Part-time)",
-   "org": "Maynooth University",
-   "place": "Ireland",
-   "field": "",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/maynooth-university-school-nursing-phd-doctoral-prize-part-time",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Weidenfeld-Hoffmann Scholarships and Leadership Programme (graduate studies | UK)",
-   "org": "Scientify Research Solutions AB",
-   "place": "United Kingdom",
-   "field": "",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-phd-experimental-and-systems-medicine",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PHD EXPERIMENTAL AND SYSTEMS MEDICINE",
-   "org": "University of Rome \"Tor Vergata\"",
-   "place": "Italy",
-   "field": "Not funded by a EU programme",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-experimental-and-systems-medicine",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-phd-ius-civile-history-and-theory-private-law",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PHD IUS CIVILE. HISTORY AND THEORY OF PRIVATE LAW",
-   "org": "University of Rome \"Tor Vergata\"",
-   "place": "Italy",
-   "field": "Not funded by a EU programme",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-ius-civile-history-and-theory-private-law",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-phd-enterprise-engineering",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PHD ENTERPRISE ENGINEERING",
-   "org": "University of Rome \"Tor Vergata\"",
-   "place": "Italy",
-   "field": "Not funded by a EU programme",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-enterprise-engineering",
-   "seen": "2026-12-05"
-  },
-  {
-   "id": "eur-phd-physics",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PHD PHYSICS",
-   "org": "University of Rome \"Tor Vergata\"",
-   "place": "Italy",
-   "field": "Not funded by a EU programme",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-physics",
    "seen": "2026-12-05"
   },
   {
@@ -1504,86 +1594,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR3572-HELDUM-001/Default.aspx?lang=EN",
-   "seen": "2026-11-29"
-  },
-  {
-   "id": "cnrs-UMR6502-NICDUP-003",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD in Nanocharacterization with lithium tracing for Li-ion batteries (M/F)",
-   "org": "Institut des matériaux de Nantes Jean Rouxel",
-   "place": "NANTES, Loire-Atlantique, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6502-NICDUP-003/Default.aspx?lang=EN",
-   "seen": "2026-11-29"
-  },
-  {
-   "id": "cnrs-UMR6004-BARPAS-008",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD in inverse problems for biomedical images (M/F)",
-   "org": "Laboratoire des sciences du numérique à Nantes",
-   "place": "NANTES, Loire-Atlantique, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6004-BARPAS-008/Default.aspx?lang=EN",
-   "seen": "2026-11-29"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "University of Florida — ESSIE",
-   "place": "United States",
-   "field": "Engineering",
-   "posted": "",
-   "deadline": "",
-   "id": "li-uf-essie-2027",
-   "title": "Funded PhD positions for Fall 2027 — Civil, Coastal & Environmental Engineering (about 15 openings)",
-   "added": "2026-11-13",
-   "url": "https://essie.ufl.edu/",
-   "how": {
-    "ar": "راسل مكتب الدراسات العليا في ESSIE (العنوان مذكور في الإعلان وعلى موقع الكلية) واذكر التخصص والأستاذ الذي يهمك. التمويل يغطي الرسوم وراتباً لا يقل عن 36,000 دولار سنوياً وتأميناً صحياً.",
-    "en": "Email the ESSIE graduate office (address in the call and on the school site) naming the specialisation and faculty member you are interested in. Funding covers tuition, a stipend of at least $36,000 a year and health insurance."
-   },
-   "seen": "2026-11-29"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "TU Wien — Distributed Systems Group",
-   "place": "Austria",
-   "field": "Computer science",
-   "posted": "",
-   "deadline": "",
-   "id": "li-tuwien-edgeai-drone",
-   "title": "PhD Position in Distributed Edge AI for Autonomous Drone Inspection (36 months, start January 2027)",
-   "added": "2026-11-13",
-   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7527044653255122945/",
-   "how": {
-    "ar": "أرسل ملف PDF واحداً يضم بياناً بحثياً موجزاً، السيرة الذاتية، ملخص رسالة الماجستير، الشهادات وكشوف العلامات إلى البريد المذكور في الإعلان. لا تُقبل الطلبات عبر رسائل لينكدإن. يشترط ماجستير في علوم الحاسوب أو مجال قريب.",
-    "en": "Email a single PDF with a brief research statement, CV, a short summary of your thesis, degree certificates and transcripts to the address in the call. Applications by LinkedIn message are not accepted. A master's in computer science or a related field is required."
-   },
-   "seen": "2026-11-29"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "University of Waterloo",
-   "place": "Canada",
-   "field": "Mechanical engineering",
-   "posted": "",
-   "deadline": "2026-12-20",
-   "id": "li-waterloo-combustion",
-   "title": "Funded MASc and PhD positions — Turbulent Combustion and Fire Modelling (CFD)",
-   "added": "2026-11-13",
-   "url": "https://www.linkedin.com/in/cecile-devaud-0a2916/recent-activity/all/",
-   "how": {
-    "ar": "أرسل بياناً موجزاً عن خبرتك البحثية مع السيرة الذاتية وكشوف العلامات إلى بريد المشرفة المذكور في الإعلان. تُراجع الطلبات أولاً بأول، والأولوية للموجودين في كندا.",
-    "en": "Email a brief statement of research experience, your CV and transcripts to the supervisor's address in the call. Applications are reviewed on a rolling basis; candidates already in Canada are prioritised."
-   },
    "seen": "2026-11-29"
   }
  ]
