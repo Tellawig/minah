@@ -1,6 +1,175 @@
 window.LATEST = {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
+  {
+   "id": "eur-phd-scholarship-opportunity-mathematical-optics-and-computational-imaging",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Scholarship Opportunity: Mathematical Optics and Computational Imaging",
+   "org": "University College Dublin",
+   "place": "Ireland",
+   "field": "Not funded by a EU programme",
+   "posted": "2026-12-07",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-scholarship-opportunity-mathematical-optics-and-computational-imaging",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-kit-graduate-excellence-program-gradexcpro",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "KIT Graduate Excellence Program (GradExcPro)",
+   "org": "Karlsruhe Institute of Technology (KIT)",
+   "place": "Germany",
+   "field": "",
+   "posted": "2026-12-03",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/kit-graduate-excellence-program-gradexcpro",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-phd-researcher-functional-inks-and-multilayer-printed-electronics",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Researcher in Functional Inks and Multilayer Printed Electronics",
+   "org": "Latvian Council of Science",
+   "place": "Latvia",
+   "field": "Horizon Europe",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-researcher-functional-inks-and-multilayer-printed-electronics",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-public-selection-call-admissions-phd-programmes-higher-education-institutions-0",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Public selection call for admissions to PhD programmes in Higher Education Institutions for Artistic, Musical and Choreographic Training (AFAM) associated with \"Practice, sciences and technology of the tangible and intangible musical heritage\"",
+   "org": "Conservatorio di musica di Cosenza \"S. Giacomantonio\"",
+   "place": "Italy",
+   "field": "Not funded by a EU programme",
+   "posted": "2026-11-29",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/public-selection-call-admissions-phd-programmes-higher-education-institutions-0",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-parma-youth-academies-2027",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PARMA YOUTH ACADEMIES 2027",
+   "org": "University of Parma",
+   "place": "Italy",
+   "field": "",
+   "posted": "2026-11-20",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/parma-youth-academies-2027",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-maynooth-university-school-nursing-phd-doctoral-prize-part-time",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Maynooth University School of Nursing - PhD Doctoral Prize (Part-time)",
+   "org": "Maynooth University",
+   "place": "Ireland",
+   "field": "",
+   "posted": "2026-11-20",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/maynooth-university-school-nursing-phd-doctoral-prize-part-time",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Weidenfeld-Hoffmann Scholarships and Leadership Programme (graduate studies | UK)",
+   "org": "Scientify Research Solutions AB",
+   "place": "United Kingdom",
+   "field": "",
+   "posted": "2026-11-19",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-phd-experimental-and-systems-medicine",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PHD EXPERIMENTAL AND SYSTEMS MEDICINE",
+   "org": "University of Rome \"Tor Vergata\"",
+   "place": "Italy",
+   "field": "Not funded by a EU programme",
+   "posted": "2026-11-19",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-experimental-and-systems-medicine",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "eur-phd-ius-civile-history-and-theory-private-law",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PHD IUS CIVILE. HISTORY AND THEORY OF PRIVATE LAW",
+   "org": "University of Rome \"Tor Vergata\"",
+   "place": "Italy",
+   "field": "Not funded by a EU programme",
+   "posted": "2026-11-19",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-ius-civile-history-and-theory-private-law",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "cnrs-UMR7253-JULMOR-008",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD in event vision for robotics M/F",
+   "org": "Heuristique et Diagnostic des Systèmes Complexes",
+   "place": "COMPIEGNE, Oise, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7253-JULMOR-008/Default.aspx?lang=EN",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "cnrs-UMR9001-KAMBEN-008",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "GÉNÉRATION D'ÉTATS INTRIQUÉS MULTI-PHOTONS AVEC DES NANO-OPOS (M/F)",
+   "org": "Centre de Nanosciences et de Nanotechnologies",
+   "place": "PALAISEAU, Essonne, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR9001-KAMBEN-008/Default.aspx?lang=EN",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "cnrs-UMR8520-SOPBAR-002",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "Doctoral thesis: Design, development, and characterization of Terahertz sources for molecular and atomic spectroscopy (M/F)",
+   "org": "Institut d'Electronique de Microélectronique et de Nanotechnologie",
+   "place": "VILLENEUVE D ASCQ, Nord, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8520-SOPBAR-002/Default.aspx?lang=EN",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "cnrs-UPR3572-HELDUM-001",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD student (M/F) in immunology at the interface with chemistry – Development of an innovative nano/biotherapy for rheumatoid arthritis",
+   "org": "Immunologie, Immunopathologie et Chimie Thérapeutique",
+   "place": "STRASBOURG, Bas-Rhin, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR3572-HELDUM-001/Default.aspx?lang=EN",
+   "seen": "2026-12-09"
+  },
   {
    "id": "eur-485976",
    "source": "euraxess",
@@ -51,19 +220,6 @@ window.LATEST = {
    "posted": "2026-12-08",
    "deadline": "2027-01-15",
    "url": "https://euraxess.ec.europa.eu/jobs/485967",
-   "seen": "2026-12-08"
-  },
-  {
-   "id": "eur-msca-postdoctoral-fellowship-2027-hosting-offer-computational-regulatory-genomics",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "MSCA Postdoctoral Fellowship 2027: Hosting Offer in Computational Regulatory Genomics, Single-cell ATAC-seq and Enhancer Modelling",
-   "org": "INSERM",
-   "place": "France",
-   "field": "Horizon Europe - MSCA",
-   "posted": "2026-12-08",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/hosting/msca-postdoctoral-fellowship-2027-hosting-offer-computational-regulatory-genomics",
    "seen": "2026-12-08"
   },
   {
@@ -1144,19 +1300,6 @@ window.LATEST = {
    "seen": "2026-12-04"
   },
   {
-   "id": "cnrs-UMR9198-DANNOO-007",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD student (M/F) in bioinformatics / genomics",
-   "org": "Institut de Biologie Intégrative de la Cellule",
-   "place": "GIF SUR YVETTE, Essonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR9198-DANNOO-007/Default.aspx?lang=EN",
-   "seen": "2026-12-04"
-  },
-  {
    "id": "cnrs-UMR5026-FREBON0-297",
    "source": "cnrs",
    "kind": "phd",
@@ -1209,32 +1352,6 @@ window.LATEST = {
    "seen": "2026-12-04"
   },
   {
-   "id": "cnrs-UPR8001-FLOLAM-016",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PH-D Predictive force control for industrial manipulation (M/F)",
-   "org": "Laboratoire d'analyse et d'architecture des systèmes",
-   "place": "TOULOUSE, Haute-Garonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR8001-FLOLAM-016/Default.aspx?lang=EN",
-   "seen": "2026-12-04"
-  },
-  {
-   "id": "cnrs-UMR6524-AUDCHA-041",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD thesis (M/F): In situ physical properties of phases containing volatile elements under lower mantle conditions",
-   "org": "Laboratoire magmas et volcans",
-   "place": "CLERMONT FERRAND, Puy-de-Dôme, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6524-AUDCHA-041/Default.aspx?lang=EN",
-   "seen": "2026-12-04"
-  },
-  {
    "id": "cnrs-UMR7271-GUIURV-001",
    "source": "cnrs",
    "kind": "phd",
@@ -1245,19 +1362,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7271-GUIURV-001/Default.aspx?lang=EN",
-   "seen": "2026-12-04"
-  },
-  {
-   "id": "cnrs-UPR8521-ADRTOU-009",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD M/F Development of Numerical Methods for Simulating Two-Phase Flows with Interface Resolution and Property Jumps",
-   "org": "Laboratoire Procédés, Matériaux et Energie Solaire",
-   "place": "PERPIGNAN, Pyrénées-Orientales, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR8521-ADRTOU-009/Default.aspx?lang=EN",
    "seen": "2026-12-04"
   },
   {
@@ -1313,45 +1417,6 @@ window.LATEST = {
    "seen": "2026-12-03"
   },
   {
-   "id": "cnrs-UPR8521-NAOAUT-015",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD Position (M/F) - \"Local disruption management and tactical optimisation\"",
-   "org": "Laboratoire Procédés, Matériaux et Energie Solaire",
-   "place": "PERPIGNAN, Pyrénées-Orientales, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR8521-NAOAUT-015/Default.aspx?lang=EN",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "cnrs-UMR9191-ANTCOU-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Phd student (M/F) in evolutionary neurobiology / neuroethology",
-   "org": "Évolution, génomes, comportement et écologie",
-   "place": "GIF SUR YVETTE, Essonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR9191-ANTCOU-001/Default.aspx?lang=EN",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "cnrs-UMR5292-FABCHA0-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Doctoral student (M/F) in medical imaging for toxicology",
-   "org": "Centre de Recherche en Neurosciences de Lyon",
-   "place": "BRON, Rhône, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5292-FABCHA0-001/Default.aspx?lang=EN",
-   "seen": "2026-12-03"
-  },
-  {
    "id": "eur-484264",
    "source": "euraxess",
    "kind": "funding",
@@ -1362,19 +1427,6 @@ window.LATEST = {
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://euraxess.ec.europa.eu/jobs/484264",
-   "seen": "2026-12-01"
-  },
-  {
-   "id": "eur-484240",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Call for a selection process calling for a competition for a position of pre-doctoral research staff in training with reference PRE80_2026 (Institute of Catalan Language and Culture)",
-   "org": "Universitat de Girona",
-   "place": "Spain",
-   "field": "Literature",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-08",
-   "url": "https://euraxess.ec.europa.eu/jobs/484240",
    "seen": "2026-12-01"
   },
   {
@@ -1558,58 +1610,6 @@ window.LATEST = {
    "deadline": "2026-12-16",
    "url": "https://euraxess.ec.europa.eu/jobs/483937",
    "seen": "2026-11-30"
-  },
-  {
-   "id": "cnrs-UMR5297-MELDES0-343",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Ph.D. Student in Neuroscience: “Analysis of the Dynamic Nanoscale Organization of the Periodic Axonal Cytoskeleton in Response to Extracellular and Intracellular Mechanical Forces” (M/F)",
-   "org": "Institut Interdisciplinaire de Neurosciences",
-   "place": "BORDEAUX, Gironde, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5297-MELDES0-343/Default.aspx?lang=EN",
-   "seen": "2026-11-30"
-  },
-  {
-   "id": "cnrs-UMR8180-ANNDOL-002",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD (M/F) in materials chemistry",
-   "org": "Institut Lavoisier de Versailles",
-   "place": "VERSAILLES, Yvelines, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8180-ANNDOL-002/Default.aspx?lang=EN",
-   "seen": "2026-11-30"
-  },
-  {
-   "id": "cnrs-UMR8205-XINZHU-002",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD student (M/F) : Machine-learning-driven molecular simulation of mineral carbonation",
-   "org": "Laboratoire Navier",
-   "place": "CHAMPS SUR MARNE, Seine-et-Marne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8205-XINZHU-002/Default.aspx?lang=EN",
-   "seen": "2026-11-30"
-  },
-  {
-   "id": "eur-483853",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Postdoctorate in computational neuroscience (M/F)",
-   "org": "CNRS - National Center for Scientific Research",
-   "place": "France",
-   "field": "Physics",
-   "posted": "2026-11-29",
-   "deadline": "2026-12-19",
-   "url": "https://euraxess.ec.europa.eu/jobs/483853",
-   "seen": "2026-11-29"
   }
  ]
 };
