@@ -1,6 +1,45 @@
 window.LATEST = {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "id": "eur-487205",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Researcher in Management Accounting and Control",
+   "org": "KU Leuven",
+   "place": "Belgium",
+   "field": "Economics",
+   "posted": "2026-12-13",
+   "deadline": "2027-01-11",
+   "url": "https://euraxess.ec.europa.eu/jobs/487205",
+   "seen": "2026-12-13"
+  },
+  {
+   "id": "eur-487207",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "Postdoctoral Fellow in Computational Astrophysics",
+   "org": "Stockholms Universitet",
+   "place": "Sweden",
+   "field": "Astronomy",
+   "posted": "2026-12-13",
+   "deadline": "2027-01-20",
+   "url": "https://euraxess.ec.europa.eu/jobs/487207",
+   "seen": "2026-12-13"
+  },
+  {
+   "id": "eur-487210",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "Postdoctoral position: study of a membrane transceptor (M/F)",
+   "org": "CNRS - National Center for Scientific Research",
+   "place": "France",
+   "field": "Biological sciences",
+   "posted": "2026-12-13",
+   "deadline": "2027-01-02",
+   "url": "https://euraxess.ec.europa.eu/jobs/487210",
+   "seen": "2026-12-13"
+  },
   {
    "id": "eur-487074",
    "source": "euraxess",
@@ -610,19 +649,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7253-JULMOR-008/Default.aspx?lang=EN",
-   "seen": "2026-12-09"
-  },
-  {
-   "id": "cnrs-UMR9001-KAMBEN-008",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "GÉNÉRATION D'ÉTATS INTRIQUÉS MULTI-PHOTONS AVEC DES NANO-OPOS (M/F)",
-   "org": "Centre de Nanosciences et de Nanotechnologies",
-   "place": "PALAISEAU, Essonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR9001-KAMBEN-008/Default.aspx?lang=EN",
    "seen": "2026-12-09"
   },
   {
@@ -1578,32 +1604,6 @@ window.LATEST = {
    "posted": "2026-12-03",
    "deadline": "2026-12-18",
    "url": "https://euraxess.ec.europa.eu/jobs/484969",
-   "seen": "2026-12-04"
-  },
-  {
-   "id": "eur-484968",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "TERRA-MED predoctoral programme – PhD position open at UIB-4",
-   "org": "Universitat de les Illes Balears",
-   "place": "Spain",
-   "field": "Geography",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-31",
-   "url": "https://euraxess.ec.europa.eu/jobs/484968",
-   "seen": "2026-12-04"
-  },
-  {
-   "id": "eur-484967",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PhD Candidate in Computer Graphics for Digital Heritage Twins",
-   "org": "NTNU Norwegian University of Science and Technology",
-   "place": "Norway",
-   "field": "Computer science",
-   "posted": "2026-12-03",
-   "deadline": "2027-01-31",
-   "url": "https://euraxess.ec.europa.eu/jobs/484967",
    "seen": "2026-12-04"
   }
  ]
