@@ -1,6 +1,71 @@
 window.LATEST = {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "id": "eur-488186",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Doctoral student in large language model interpretability",
+   "org": "Talentech",
+   "place": "Sweden",
+   "field": "Computer science",
+   "posted": "2026-12-17",
+   "deadline": "2027-02-15",
+   "url": "https://euraxess.ec.europa.eu/jobs/488186",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "eur-488187",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD postiion in plant RNA biology",
+   "org": "Talentech",
+   "place": "Sweden",
+   "field": "Biological sciences",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-04",
+   "url": "https://euraxess.ec.europa.eu/jobs/488187",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "eur-488193",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "EngD position in Micro- and Nanofabrication for Neural Implants",
+   "org": "AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Engineering",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-31",
+   "url": "https://euraxess.ec.europa.eu/jobs/488193",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "eur-msca-global-fellowships-spend-your-outgoing-phase-us-melbourne-australia",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "MSCA GLOBAL FELLOWSHIPS – SPEND YOUR OUTGOING PHASE WITH US IN MELBOURNE, AUSTRALIA",
+   "org": "St Vincent's Institute",
+   "place": "Australia",
+   "field": "Horizon Europe - MSCA",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu/jobs/hosting/msca-global-fellowships-spend-your-outgoing-phase-us-melbourne-australia",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "cnrs-UMR8023-JULMAN-008",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD on \"Investigating dynamics of Floquet states in topological crystalline insulators\"(M/F)",
+   "org": "Laboratoire de physique de l'ENS",
+   "place": "PARIS 05, Paris, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8023-JULMAN-008/Default.aspx?lang=EN",
+   "seen": "2026-12-17"
+  },
   {
    "id": "eur-488155",
    "source": "euraxess",
@@ -405,19 +470,6 @@ window.LATEST = {
    "seen": "2026-12-16"
   },
   {
-   "id": "cnrs-UMR5089-EMMLEF-008",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD position (M/F) Role of megakaryocytes in post-acute infection syndromes",
-   "org": "Institut de Pharmacologie et Biologie Structurale",
-   "place": "TOULOUSE, Haute-Garonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5089-EMMLEF-008/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
    "id": "cnrs-UMR6004-BARPAS-008",
    "source": "cnrs",
    "kind": "phd",
@@ -733,19 +785,6 @@ window.LATEST = {
    "posted": "2026-12-14",
    "deadline": "2026-12-31",
    "url": "https://euraxess.ec.europa.eu/jobs/487300",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487289",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "R1 Predoctoral Researcher",
-   "org": "Fundació Hospital Universitari Vall d'Hebron- Institut de recerca",
-   "place": "Spain",
-   "field": "Biological sciences",
-   "posted": "2026-12-14",
-   "deadline": "2026-12-16",
-   "url": "https://euraxess.ec.europa.eu/jobs/487289",
    "seen": "2026-12-14"
   },
   {
@@ -1565,45 +1604,6 @@ window.LATEST = {
    "posted": "2026-12-08",
    "deadline": "2027-01-03",
    "url": "https://euraxess.ec.europa.eu/jobs/485975",
-   "seen": "2026-12-08"
-  },
-  {
-   "id": "eur-485971",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Three doctoral scholarships in chiral nanomaterials and light-emitting diodes (BCP-LED)",
-   "org": "University of Warsaw",
-   "place": "Poland",
-   "field": "Chemistry",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-21",
-   "url": "https://euraxess.ec.europa.eu/jobs/485971",
-   "seen": "2026-12-08"
-  },
-  {
-   "id": "eur-485967",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Predoctoral researcher",
-   "org": "IrsiCaixa AIDS Research Institute",
-   "place": "Spain",
-   "field": "Biological sciences",
-   "posted": "2026-12-08",
-   "deadline": "2027-01-15",
-   "url": "https://euraxess.ec.europa.eu/jobs/485967",
-   "seen": "2026-12-08"
-  },
-  {
-   "id": "cnrs-UMR5519-NATLAW-051",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "M/F PhD \"Experimental study of hydrodynamics and mass transfer in bubble columns in heterogeneous regimes\"",
-   "org": "Laboratoire des Ecoulements Géophysiques et Industriels",
-   "place": "GIERES, Isère, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5519-NATLAW-051/Default.aspx?lang=EN",
    "seen": "2026-12-08"
   }
  ]
