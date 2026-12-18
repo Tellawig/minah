@@ -1,6 +1,58 @@
 window.LATEST = {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "eur-488569",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD position: Development of Anisotropic Polymer Scaffolds for Guided Cell Colonization",
+   "org": "University of Liege",
+   "place": "Belgium",
+   "field": "Chemistry",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-25",
+   "url": "https://euraxess.ec.europa.eu/jobs/488569",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "eur-488417",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD student in Microbiology",
+   "org": "Uppsala Universitet via MyNetwork",
+   "place": "Sweden",
+   "field": "Biological sciences",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-22",
+   "url": "https://euraxess.ec.europa.eu/jobs/488417",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "eur-488418",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Position eXtended Reality for Inclusive Automated Vehicle Interaction",
+   "org": "Delft University of Technology via AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Engineering",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://euraxess.ec.europa.eu/jobs/488418",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "cnrs-UMR5519-NATLAW-051",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "M/F PhD \"Experimental study of hydrodynamics and mass transfer in bubble columns in heterogeneous regimes\"",
+   "org": "Laboratoire des Ecoulements Géophysiques et Industriels",
+   "place": "GIERES, Isère, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5519-NATLAW-051/Default.aspx?lang=EN",
+   "seen": "2026-12-18"
+  },
   {
    "id": "eur-488186",
    "source": "euraxess",
@@ -38,19 +90,6 @@ window.LATEST = {
    "posted": "2026-12-17",
    "deadline": "2027-01-31",
    "url": "https://euraxess.ec.europa.eu/jobs/488193",
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "eur-msca-global-fellowships-spend-your-outgoing-phase-us-melbourne-australia",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "MSCA GLOBAL FELLOWSHIPS – SPEND YOUR OUTGOING PHASE WITH US IN MELBOURNE, AUSTRALIA",
-   "org": "St Vincent's Institute",
-   "place": "Australia",
-   "field": "Horizon Europe - MSCA",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/hosting/msca-global-fellowships-spend-your-outgoing-phase-us-melbourne-australia",
    "seen": "2026-12-17"
   },
   {
@@ -441,32 +480,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7590-FREDAT-004/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR8263-MAXWER-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD in molecular biology (M/F) - Contribution of the 'dark genome' to genomic plasticity, phenotypic diversity, and evolution in yeast",
-   "org": "Développement, Adaptation, Vieillissement",
-   "place": "PARIS 05, Paris, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8263-MAXWER-001/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR7161-KEVVER-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Doctorant en Informatique/Réseaux (M/F)",
-   "org": "Laboratoire d'Informatique de l'Ecole Polytechnique",
-   "place": "PALAISEAU, Essonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7161-KEVVER-001/Default.aspx?lang=EN",
    "seen": "2026-12-16"
   },
   {
@@ -1423,19 +1436,6 @@ window.LATEST = {
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8181-OLIMEN-005/Default.aspx?lang=EN",
    "seen": "2026-12-11"
-  },
-  {
-   "id": "eur-486632",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Research Scholarship of Research Initiation for the scientific area of Electrical, electronic and information engineering Scientific - IST/2026/BL225",
-   "org": "Instituto Superior Técnico",
-   "place": "Portugal",
-   "field": "Engineering",
-   "posted": "2026-12-10",
-   "deadline": "2026-12-17",
-   "url": "https://euraxess.ec.europa.eu/jobs/486632",
-   "seen": "2026-12-10"
   },
   {
    "id": "eur-486630",
