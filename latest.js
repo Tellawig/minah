@@ -1,6 +1,45 @@
 window.LATEST = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "id": "cnrs-UPR2940-ELOBER-186",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD: Detecting thermal signatures of phonon tunneling by scanning thermal microscopy at very low temperature (M/F)",
+   "org": "Institut NEEL",
+   "place": "GRENOBLE, Isère, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UPR2940-ELOBER-186/Default.aspx?lang=EN",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "cnrs-UMR7288-AMBGUA-031",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD student in biology (M/F)",
+   "org": "Institut de Biologie du Développement de Marseille",
+   "place": "MARSEILLE 09, Bouches-du-Rhône, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7288-AMBGUA-031/Default.aspx?lang=EN",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "cnrs-UMR7077-NICCLA-002",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD in animal cognition (M/F)",
+   "org": "Centre de Recherche en Psychologie et Neurosciences",
+   "place": "MARSEILLE 03, Bouches-du-Rhône, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7077-NICCLA-002/Default.aspx?lang=EN",
+   "seen": "2026-12-22"
+  },
   {
    "id": "eur-489081",
    "source": "euraxess",
@@ -194,45 +233,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7253-SEBDES-020/Default.aspx?lang=EN",
-   "seen": "2026-12-20"
-  },
-  {
-   "id": "cnrs-UMR7253-JULMOR-008",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD in event vision for robotics M/F",
-   "org": "Heuristique et Diagnostic des Systèmes Complexes",
-   "place": "COMPIEGNE, Oise, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7253-JULMOR-008/Default.aspx?lang=EN",
-   "seen": "2026-12-20"
-  },
-  {
-   "id": "cnrs-UMR5297-MELDES0-343",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Ph.D. Student in Neuroscience: “Analysis of the Dynamic Nanoscale Organization of the Periodic Axonal Cytoskeleton in Response to Extracellular and Intracellular Mechanical Forces” (M/F)",
-   "org": "Institut Interdisciplinaire de Neurosciences",
-   "place": "BORDEAUX, Gironde, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5297-MELDES0-343/Default.aspx?lang=EN",
-   "seen": "2026-12-20"
-  },
-  {
-   "id": "cnrs-UMR8180-ANNDOL-002",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD (M/F) in materials chemistry",
-   "org": "Institut Lavoisier de Versailles",
-   "place": "VERSAILLES, Yvelines, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8180-ANNDOL-002/Default.aspx?lang=EN",
    "seen": "2026-12-20"
   },
   {
