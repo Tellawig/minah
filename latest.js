@@ -1,6 +1,84 @@
 window.LATEST = {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "eur-489904",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "University Assistant Pre-Doc 2026/0320",
+   "org": "Veterinärmedizinische Universität Wien (University of Veterinary Medicine Vienna)",
+   "place": "Austria",
+   "field": "Medical sciences",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-13",
+   "url": "https://euraxess.ec.europa.eu/jobs/489904",
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "eur-489892",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven Systems - DTU Wind",
+   "org": "Technical University Of Denmark",
+   "place": "Denmark",
+   "field": "Engineering",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-31",
+   "url": "https://euraxess.ec.europa.eu/jobs/489892",
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "eur-489891",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Entry level technician- master student",
+   "org": "Babes-Bolyai University",
+   "place": "Romania",
+   "field": "Chemistry",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-12",
+   "url": "https://euraxess.ec.europa.eu/jobs/489891",
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "eur-489888",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "University Assistant (Doctorate/Ph.D.)",
+   "org": "Johannes Kepler University",
+   "place": "Austria",
+   "field": "Medical sciences",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-22",
+   "url": "https://euraxess.ec.europa.eu/jobs/489888",
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "eur-489882",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD student position in the project related design and synthesis of receptors for the selective extraction of hydrated rare earth salts from mixtures - Kajetan Dąbrowa Group",
+   "org": "Institute of Organic Chemistry Polish Academy of Sciences",
+   "place": "Poland",
+   "field": "Chemistry",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-03",
+   "url": "https://euraxess.ec.europa.eu/jobs/489882",
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "cnrs-UMR6004-STECAR-018",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "Doctorate Thesis - Design, Control, and Prototyping of Aerial Cable-Driven Parallel Robots for Automated Building Facade Interventions (M/F)",
+   "org": "Laboratoire des sciences du numérique à Nantes",
+   "place": "NANTES, Loire-Atlantique, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6004-STECAR-018/Default.aspx?lang=EN",
+   "seen": "2026-12-23"
+  },
   {
    "id": "cnrs-UPR2940-ELOBER-186",
    "source": "cnrs",
@@ -116,45 +194,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5224-ETICOR-001/Default.aspx?lang=EN",
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "cnrs-UMR7179-YAMSEK-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Doctorant(e) M/F en morphologie fonctionnelle et évolution",
-   "org": "Mécanismes Adaptatifs et Evolution",
-   "place": "PARIS 05, Paris, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7179-YAMSEK-001/Default.aspx?lang=EN",
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "cnrs-UMR5269-CATPIC-010",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD Student M/F Study of different PCB technologies more sustainable modular power electronics.",
-   "org": "Laboratoire de Génie Electrique de Grenoble",
-   "place": "GRENOBLE, Isère, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5269-CATPIC-010/Default.aspx?lang=EN",
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "cnrs-UMR5557-BEABIG-048",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD position (M/F): Ecology of Nocardia in France, from the environment to clinical settings: persistence, virulence and antibiotic resistance phenotypes",
-   "org": "Ecologie Microbienne",
-   "place": "LYON 08, Rhône, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx?lang=EN",
    "seen": "2026-12-21"
   },
   {
@@ -1556,45 +1595,6 @@ window.LATEST = {
    "deadline": "2027-01-15",
    "url": "https://euraxess.ec.europa.eu/jobs/487216",
    "seen": "2026-12-14"
-  },
-  {
-   "id": "cnrs-UMR5128-ARAALI-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Ph.D. Student in Artificial Intelligence Applied to Polymer Synthesis (M/F)",
-   "org": "Catalyse, Polymérisation, Procédés et Matériaux",
-   "place": "VILLEURBANNE, Rhône, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5128-ARAALI-001/Default.aspx?lang=EN",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "cnrs-UMR8259-VANLAN-005",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD Students in Quantitative Macroeconomics and Structural Modelling M/F",
-   "org": "Sciences économiques - Sciences Po",
-   "place": "PARIS 07, Paris, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8259-VANLAN-005/Default.aspx?lang=EN",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487205",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD Researcher in Management Accounting and Control",
-   "org": "KU Leuven",
-   "place": "Belgium",
-   "field": "Economics",
-   "posted": "2026-12-13",
-   "deadline": "2027-01-11",
-   "url": "https://euraxess.ec.europa.eu/jobs/487205",
-   "seen": "2026-12-13"
   }
  ]
 };
