@@ -1,6 +1,71 @@
 window.LATEST = {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "eur-490438",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD student ethics support in military healthcare",
+   "org": "AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Ethics in health sciences",
+   "posted": "2026-12-25",
+   "deadline": "2027-01-10",
+   "url": "https://euraxess.ec.europa.eu/jobs/490438",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "eur-490439",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD in the Physics of Flowing Soft Glassy Materials",
+   "org": "AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Physics",
+   "posted": "2026-12-25",
+   "deadline": "2027-01-24",
+   "url": "https://euraxess.ec.europa.eu/jobs/490439",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "eur-490440",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD-candidate in Translational Prostate Cancer Biology",
+   "org": "AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Medical sciences",
+   "posted": "2026-12-25",
+   "deadline": "2027-02-22",
+   "url": "https://euraxess.ec.europa.eu/jobs/490440",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "eur-490442",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD in novel prokaryotic immune system",
+   "org": "Wageningen University and Research Centre via AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Biological sciences",
+   "posted": "2026-12-25",
+   "deadline": "2027-01-18",
+   "url": "https://euraxess.ec.europa.eu/jobs/490442",
+   "seen": "2026-12-25"
+  },
+  {
+   "id": "eur-490441",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "Tricks from Ticks, Protein Condensates as Drivers of Tick Attachment",
+   "org": "Wageningen University and Research Centre via AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Biological sciences",
+   "posted": "2026-12-25",
+   "deadline": "2027-01-18",
+   "url": "https://euraxess.ec.europa.eu/jobs/490441",
+   "seen": "2026-12-25"
+  },
   {
    "id": "eur-489991",
    "source": "euraxess",
@@ -259,19 +324,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5253-MARTAI-002/Default.aspx?lang=EN",
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "cnrs-UMR5224-ETICOR-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD (M/F) : Computing orthogonal maps for mesh generation",
-   "org": "Laboratoire Jean Kuntzmann",
-   "place": "MONTBONNOT ST MARTIN, Isère, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5224-ETICOR-001/Default.aspx?lang=EN",
    "seen": "2026-12-21"
   },
   {
@@ -1542,58 +1594,6 @@ window.LATEST = {
    "posted": "2026-12-14",
    "deadline": "2026-12-31",
    "url": "https://euraxess.ec.europa.eu/jobs/487300",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487282",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD project: Contribution to a One Health approach through environmental avian influenza viral detection in a context of vaccination",
-   "org": "French National Research Institute for Agriculture, Food and Environment (INRAE)",
-   "place": "France",
-   "field": "Biological sciences",
-   "posted": "2026-12-14",
-   "deadline": "2027-01-31",
-   "url": "https://euraxess.ec.europa.eu/jobs/487282",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487276",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD position in Herring Ecology and Evolution",
-   "org": "Stockholm University",
-   "place": "Sweden",
-   "field": "Biological sciences",
-   "posted": "2026-12-14",
-   "deadline": "2027-01-11",
-   "url": "https://euraxess.ec.europa.eu/jobs/487276",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487277",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD Scientific Researcher Recruitment (Initial Stage Researcher) #5447",
-   "org": "FCiências.ID",
-   "place": "Portugal",
-   "field": "Biological sciences",
-   "posted": "2026-12-14",
-   "deadline": "2027-01-05",
-   "url": "https://euraxess.ec.europa.eu/jobs/487277",
-   "seen": "2026-12-14"
-  },
-  {
-   "id": "eur-487270",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD position within the frame of the MSCA-DN SPARK",
-   "org": "Autonomous University of Madrid (Universidad Autónoma de Madrid)",
-   "place": "Spain",
-   "field": "Physics",
-   "posted": "2026-12-14",
-   "deadline": "2026-12-28",
-   "url": "https://euraxess.ec.europa.eu/jobs/487270",
    "seen": "2026-12-14"
   }
  ]
