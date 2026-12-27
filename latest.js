@@ -1,5 +1,5 @@
 window.LATEST = {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": "eur-490470",
@@ -25,71 +25,6 @@ window.LATEST = {
    "posted": "2026-12-25",
    "deadline": "2027-01-06",
    "url": "https://euraxess.ec.europa.eu/jobs/490449",
-   "seen": "2026-12-26"
-  },
-  {
-   "id": "eur-isrf-early-career-fellowship-ecf9",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "ISRF Early Career Fellowship (ECF9)",
-   "org": "Independent Social Research Foundation",
-   "place": "Netherlands",
-   "field": "",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/isrf-early-career-fellowship-ecf9",
-   "seen": "2026-12-26"
-  },
-  {
-   "id": "eur-phd-scholarship-opportunity-mathematical-optics-and-computational-imaging",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PhD Scholarship Opportunity: Mathematical Optics and Computational Imaging",
-   "org": "University College Dublin",
-   "place": "Ireland",
-   "field": "Not funded by a EU programme",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-scholarship-opportunity-mathematical-optics-and-computational-imaging",
-   "seen": "2026-12-26"
-  },
-  {
-   "id": "eur-kit-graduate-excellence-program-gradexcpro",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "KIT Graduate Excellence Program (GradExcPro)",
-   "org": "Karlsruhe Institute of Technology (KIT)",
-   "place": "Germany",
-   "field": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/kit-graduate-excellence-program-gradexcpro",
-   "seen": "2026-12-26"
-  },
-  {
-   "id": "eur-phd-researcher-functional-inks-and-multilayer-printed-electronics",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PhD Researcher in Functional Inks and Multilayer Printed Electronics",
-   "org": "Latvian Council of Science",
-   "place": "Latvia",
-   "field": "Horizon Europe",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-researcher-functional-inks-and-multilayer-printed-electronics",
-   "seen": "2026-12-26"
-  },
-  {
-   "id": "eur-parma-youth-academies-2027",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PARMA YOUTH ACADEMIES 2027",
-   "org": "University of Parma",
-   "place": "Italy",
-   "field": "",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/parma-youth-academies-2027",
    "seen": "2026-12-26"
   },
   {
