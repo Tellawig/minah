@@ -1,6 +1,19 @@
 window.LATEST = {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "id": "eur-490473",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "INFN (Italian Institute of Nuclear Physics) n. 1 Graduate Scholarship (n. 29466)",
+   "org": "Istituto Nazionale di Fisica Nucleare",
+   "place": "Italy",
+   "field": "Engineering",
+   "posted": "2026-12-26",
+   "deadline": "2027-01-11",
+   "url": "https://euraxess.ec.europa.eu/jobs/490473",
+   "seen": "2026-12-28"
+  },
   {
    "id": "eur-490470",
    "source": "euraxess",
