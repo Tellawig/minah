@@ -1,6 +1,32 @@
 window.LATEST = {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "id": "eur-490651",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "PhD Student- SONATABISKS- Dr Karolina Szczepanowska Group 12/2026",
+   "org": "The International Institute of Molecular Mechanisms and Machines Polish Academy of Sciences",
+   "place": "Poland",
+   "field": "Biological sciences",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-31",
+   "url": "https://euraxess.ec.europa.eu/jobs/490651",
+   "seen": "2026-12-29"
+  },
+  {
+   "id": "eur-490640",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Research Scholarship (“Bolsa de Investigação”) - BI/ Nº2026/00128",
+   "org": "Instituto de Telecomunicações",
+   "place": "Portugal",
+   "field": "Engineering",
+   "posted": "2026-12-29",
+   "deadline": "2027-01-12",
+   "url": "https://euraxess.ec.europa.eu/jobs/490640",
+   "seen": "2026-12-29"
+  },
   {
    "id": "eur-490473",
    "source": "euraxess",
@@ -1302,58 +1328,6 @@ window.LATEST = {
    "seen": "2026-12-16"
   },
   {
-   "id": "cnrs-UMR5558-NATARB-120",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD student (M/F) position on the role of different mutation types in the divergence of two songbird genomes and in gene regulatory evolution during speciation",
-   "org": "Laboratoire de Biométrie et Biologie Evolutive",
-   "place": "VILLEURBANNE, Rhône, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR5553-PHICHO-012",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD position on an Earth Observation-Based Approach to Assessing Long-Term Trends in the Ecological Condition of Natura 2000 Grasslands across Europe (M/F)",
-   "org": "Laboratoire d'Écologie Alpine",
-   "place": "GRENOBLE, Isère, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5553-PHICHO-012/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR7648-ALEALV-006",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD candidate on modeling of the plasma–wall interaction for electric propulsion (M/F)",
-   "org": "Laboratoire de Physique des Plasmas",
-   "place": "PALAISEAU, Essonne, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR7030-KAIKLA-001",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Phd student M/F : Scalable Smart-Contract Verification by Guided Reduction",
-   "org": "Laboratoire d'Informatique de Paris-Nord",
-   "place": "VILLETANEUSE, Seine-Saint-Denis, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7030-KAIKLA-001/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
    "id": "cnrs-UMR6004-BARPAS-008",
    "source": "cnrs",
    "kind": "phd",
@@ -1364,68 +1338,6 @@ window.LATEST = {
    "posted": "",
    "deadline": "",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6004-BARPAS-008/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR7198-MELDOG-051",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Phase-Field Modelling of Martensitic Transformation in TRIP Refractory High-Entropy Alloys M/F",
-   "org": "Institut Jean Lamour",
-   "place": "NANCY, Meurthe-et-Moselle, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7198-MELDOG-051/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "cnrs-UMR7198-MELDOG-052",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "Multi-scale modelling of discontinuous precipitation in Ni-Cr alloys M/F",
-   "org": "Institut Jean Lamour",
-   "place": "NANCY, Meurthe-et-Moselle, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7198-MELDOG-052/Default.aspx?lang=EN",
-   "seen": "2026-12-16"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "University of Florida — ESSIE",
-   "place": "United States",
-   "field": "Engineering",
-   "posted": "",
-   "deadline": "",
-   "id": "li-uf-essie-2027",
-   "title": "Funded PhD positions for Fall 2027 — Civil, Coastal & Environmental Engineering (about 15 openings)",
-   "added": "2026-11-13",
-   "url": "https://essie.ufl.edu/",
-   "how": {
-    "ar": "راسل مكتب الدراسات العليا في ESSIE (العنوان مذكور في الإعلان وعلى موقع الكلية) واذكر التخصص والأستاذ الذي يهمك. التمويل يغطي الرسوم وراتباً لا يقل عن 36,000 دولار سنوياً وتأميناً صحياً.",
-    "en": "Email the ESSIE graduate office (address in the call and on the school site) naming the specialisation and faculty member you are interested in. Funding covers tuition, a stipend of at least $36,000 a year and health insurance."
-   },
-   "seen": "2026-12-16"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "TU Wien — Distributed Systems Group",
-   "place": "Austria",
-   "field": "Computer science",
-   "posted": "",
-   "deadline": "",
-   "id": "li-tuwien-edgeai-drone",
-   "title": "PhD Position in Distributed Edge AI for Autonomous Drone Inspection (36 months, start January 2027)",
-   "added": "2026-11-13",
-   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7527044653255122945/",
-   "how": {
-    "ar": "أرسل ملف PDF واحداً يضم بياناً بحثياً موجزاً، السيرة الذاتية، ملخص رسالة الماجستير، الشهادات وكشوف العلامات إلى البريد المذكور في الإعلان. لا تُقبل الطلبات عبر رسائل لينكدإن. يشترط ماجستير في علوم الحاسوب أو مجال قريب.",
-    "en": "Email a single PDF with a brief research statement, CV, a short summary of your thesis, degree certificates and transcripts to the address in the call. Applications by LinkedIn message are not accepted. A master's in computer science or a related field is required."
-   },
    "seen": "2026-12-16"
   },
   {
@@ -1443,24 +1355,6 @@ window.LATEST = {
    "how": {
     "ar": "اختر المشروع (DC) الذي يناسبك من منشورات الشبكة، ثم قدّم عبر بوابة التقديم الخاصة بالشبكة المذكورة في كل منشور. تنطبق قاعدة التنقل في برامج ماري كوري.",
     "en": "Pick the project (DC) that fits you from the network's posts, then apply through the network's application portal linked in each post. The MSCA mobility rule applies."
-   },
-   "seen": "2026-12-16"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "Sorbonne Université — Institut de Biologie Paris-Seine",
-   "place": "France",
-   "field": "Plant biology",
-   "posted": "",
-   "deadline": "",
-   "id": "li-sorbonne-sunflower",
-   "title": "PhD Position: Molecular and epigenetic basis of maternal environmental memory in sunflower seeds",
-   "added": "2026-11-13",
-   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526655210304241664/",
-   "how": {
-    "ar": "أرسل سيرة ذاتية مفصلة، رسالة دافع، وبيانات اثنين من المعرّفين إلى البريد المذكور في الإعلان. يشترط ماجستير في بيولوجيا النبات أو البيولوجيا الجزيئية أو مجال قريب.",
-    "en": "Send a detailed CV, a cover letter and the contact details of two referees to the address in the call. A master's in plant biology, molecular biology or a related field is required."
    },
    "seen": "2026-12-16"
   },
@@ -1497,24 +1391,6 @@ window.LATEST = {
    "how": {
     "ar": "قدّم عبر نظام القبول في برنامج الدكتوراه بالمعهد (العلاقات الدولية / العلوم السياسية)، واذكر في رسالة الدافع أنك مهتم بهذا المقعد البحثي.",
     "en": "Apply through the Institute's PhD admissions process (International Relations / Political Science) and state your interest in this research position in your motivation letter."
-   },
-   "seen": "2026-12-16"
-  },
-  {
-   "source": "linkedin",
-   "kind": "phd",
-   "org": "Rowan University — Department of Mathematics",
-   "place": "United States",
-   "field": "Applied mathematics",
-   "posted": "",
-   "deadline": "",
-   "id": "li-rowan-biocomp",
-   "title": "PhD Positions in Applied Mathematics — BioComp Group (scientific machine learning, computational biomedicine)",
-   "added": "2026-11-13",
-   "url": "https://guanshengli.com",
-   "how": {
-    "ar": "أرسل بالبريد الإلكتروني إلى المشرف (العنوان في الإعلان وعلى موقعه): السيرة الذاتية، كشوف العلامات، بياناً موجزاً عن اهتمامك البحثي، وأي منشورات أو مشاريع.",
-    "en": "Email the supervisor (address in the call and on his page) your CV, transcripts, a brief statement of research interests and any publications or projects."
    },
    "seen": "2026-12-16"
   },
