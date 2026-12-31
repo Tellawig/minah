@@ -1,6 +1,32 @@
 window.LATEST = {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "id": "eur-490780",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Senior Scientist (Diploma/Master)",
+   "org": "University of Innsbruck",
+   "place": "Austria",
+   "field": "Juridical sciences",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-09",
+   "url": "https://euraxess.ec.europa.eu/jobs/490780",
+   "seen": "2026-12-31"
+  },
+  {
+   "id": "eur-490781",
+   "source": "euraxess",
+   "kind": "funding",
+   "title": "Funded PhD Opportunity: Energy Communities and Active Distribution Networks",
+   "org": "jobRxiv",
+   "place": "Spain",
+   "field": "Engineering",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "url": "https://euraxess.ec.europa.eu/jobs/490781",
+   "seen": "2026-12-31"
+  },
   {
    "id": "eur-490679",
    "source": "euraxess",
@@ -90,71 +116,6 @@ window.LATEST = {
    "posted": "2026-12-07",
    "deadline": "",
    "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-scholarship-opportunity-mathematical-optics-and-computational-imaging",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "eur-kit-graduate-excellence-program-gradexcpro",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "KIT Graduate Excellence Program (GradExcPro)",
-   "org": "Karlsruhe Institute of Technology (KIT)",
-   "place": "Germany",
-   "field": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/kit-graduate-excellence-program-gradexcpro",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "eur-parma-youth-academies-2027",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PARMA YOUTH ACADEMIES 2027",
-   "org": "University of Parma",
-   "place": "Italy",
-   "field": "",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/parma-youth-academies-2027",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "eur-maynooth-university-school-nursing-phd-doctoral-prize-part-time",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Maynooth University School of Nursing - PhD Doctoral Prize (Part-time)",
-   "org": "Maynooth University",
-   "place": "Ireland",
-   "field": "",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/maynooth-university-school-nursing-phd-doctoral-prize-part-time",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "eur-weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "Weidenfeld-Hoffmann Scholarships and Leadership Programme (graduate studies | UK)",
-   "org": "Scientify Research Solutions AB",
-   "place": "United Kingdom",
-   "field": "",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/weidenfeld-hoffmann-scholarships-and-leadership-programme-graduate-studies-uk",
-   "seen": "2026-12-30"
-  },
-  {
-   "id": "eur-phd-economics-finance-and-management",
-   "source": "euraxess",
-   "kind": "funding",
-   "title": "PhD in Economics, Finance and Management",
-   "org": "Masaryk University - Faculty of Economics and Administration",
-   "place": "Czech Republic",
-   "field": "",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/funding/phd-economics-finance-and-management",
    "seen": "2026-12-30"
   },
   {
@@ -1211,19 +1172,6 @@ window.LATEST = {
    "seen": "2026-12-16"
   },
   {
-   "id": "eur-487686",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Junior doctoral researcher_WiSe - Investigador Junior",
-   "org": "Universidade Católica Portuguesa - Porto",
-   "place": "Portugal",
-   "field": "Technology",
-   "posted": "2026-12-15",
-   "deadline": "2026-12-30",
-   "url": "https://euraxess.ec.europa.eu/jobs/487686",
-   "seen": "2026-12-16"
-  },
-  {
    "id": "eur-487675",
    "source": "euraxess",
    "kind": "phd",
@@ -1312,19 +1260,6 @@ window.LATEST = {
    "posted": "2026-12-15",
    "deadline": "2027-02-03",
    "url": "https://euraxess.ec.europa.eu/jobs/487620",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487615",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Doctoral Position in Biophysics",
-   "org": "University of Salzburg",
-   "place": "Austria",
-   "field": "Physics",
-   "posted": "2026-12-15",
-   "deadline": "2026-12-30",
-   "url": "https://euraxess.ec.europa.eu/jobs/487615",
    "seen": "2026-12-16"
   },
   {
