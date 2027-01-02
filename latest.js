@@ -1,6 +1,138 @@
 window.LATEST = {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "id": "eur-490863",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "MSCA PhD student in Physical Chemistry with focus on contact layers for perovskite solar cells",
+   "org": "Uppsala Universitet via MyNetwork",
+   "place": "Sweden",
+   "field": "Chemistry",
+   "posted": "2027-01-02",
+   "deadline": "2027-02-15",
+   "url": "https://euraxess.ec.europa.eu/jobs/490863",
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "eur-490848",
+   "source": "euraxess",
+   "kind": "phd",
+   "title": "Post-doctoral researcher (1.0 FTE; 36 months)",
+   "org": "Leiden University via AcademicTransfer",
+   "place": "Netherlands",
+   "field": "Political sciences",
+   "posted": "2027-01-01",
+   "deadline": "2027-02-15",
+   "url": "https://euraxess.ec.europa.eu/jobs/490848",
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "cnrs-UMR8134-DANFLO-001",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD candidate (M/F) - NESPAMEX project",
+   "org": "Laboratoire Techniques, Territoires et Sociétés",
+   "place": "CHAMPS SUR MARNE, Seine-et-Marne, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8134-DANFLO-001/Default.aspx?lang=EN",
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "cnrs-UMR5300-LUCZIN-002",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD Position (M/F): Multi-matrix environmental DNA to characterize terrestrial biodiversity and couplings between above- and below-ground compartments",
+   "org": "Centre de Recherche sur la Biodiversité et l'Environnement",
+   "place": "TOULOUSE, Haute-Garonne, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5300-LUCZIN-002/Default.aspx?lang=EN",
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "cnrs-UMR7274-CHRCAS-012",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "M/F ELECTrical Regeneration of Adsorption materials for CO2 capture",
+   "org": "Laboratoire Réactions et Génie des Procédés",
+   "place": "NANCY, Meurthe-et-Moselle, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7274-CHRCAS-012/Default.aspx?lang=EN",
+   "seen": "2027-01-02"
+  },
+  {
+   "id": "cnrs-UMR6004-BARPAS-008",
+   "source": "cnrs",
+   "kind": "phd",
+   "title": "PhD in inverse problems for biomedical images (M/F)",
+   "org": "Laboratoire des sciences du numérique à Nantes",
+   "place": "NANTES, Loire-Atlantique, France",
+   "field": "36 months",
+   "posted": "",
+   "deadline": "",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR6004-BARPAS-008/Default.aspx?lang=EN",
+   "seen": "2027-01-02"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Hosts include Imperial College London and IDIBAPS Barcelona",
+   "place": "Europe",
+   "field": "Life sciences",
+   "posted": "",
+   "deadline": "2027-01-10",
+   "id": "li-mediculous-remedy",
+   "title": "MEDIculous REMeDy (MSCA Doctoral Network) — fully funded 3-year PhD positions in diabetes, metabolic disease and precision medicine",
+   "added": "2026-11-13",
+   "url": "https://www.linkedin.com/company/mediculous-remedy/posts/",
+   "how": {
+    "ar": "اختر المشروع (DC) الذي يناسبك من منشورات الشبكة، ثم قدّم عبر بوابة التقديم الخاصة بالشبكة المذكورة في كل منشور. تنطبق قاعدة التنقل في برامج ماري كوري.",
+    "en": "Pick the project (DC) that fits you from the network's posts, then apply through the network's application portal linked in each post. The MSCA mobility rule applies."
+   },
+   "seen": "2027-01-02"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Esade Business School — Institute for Social Innovation",
+   "place": "Spain",
+   "field": "Management",
+   "posted": "",
+   "deadline": "2027-01-22",
+   "id": "li-esade-phd-management",
+   "title": "Fully funded PhD in Management — social, environmental and political change (2027 intake)",
+   "added": "2026-11-13",
+   "url": "https://www.esade.edu/research-programmes/en",
+   "how": {
+    "ar": "قدّم عبر صفحة برامج البحث في Esade. البرنامج خمس سنوات (سنتان ماجستير بحثي ثم ثلاث سنوات دكتوراه) مع إعفاء كامل من الرسوم وراتب معيشة.",
+    "en": "Apply through Esade's research programmes page. The programme lasts five years (a two-year MRes, then three years of PhD) with full tuition and a living stipend."
+   },
+   "seen": "2027-01-02"
+  },
+  {
+   "source": "linkedin",
+   "kind": "phd",
+   "org": "Geneva Graduate Institute — CCDP",
+   "place": "Switzerland",
+   "field": "Political science",
+   "posted": "",
+   "deadline": "2027-01-14",
+   "id": "li-geneva-land-civil-war",
+   "title": "Doctoral Researcher — Land, Civil War and Political Order in the Middle East (SNSF project, fieldwork in Lebanon)",
+   "added": "2026-11-13",
+   "url": "https://www.graduateinstitute.ch/",
+   "how": {
+    "ar": "قدّم عبر نظام القبول في برنامج الدكتوراه بالمعهد (العلاقات الدولية / العلوم السياسية)، واذكر في رسالة الدافع أنك مهتم بهذا المقعد البحثي.",
+    "en": "Apply through the Institute's PhD admissions process (International Relations / Political Science) and state your interest in this research position in your motivation letter."
+   },
+   "seen": "2027-01-02"
+  },
   {
    "id": "eur-490853",
    "source": "euraxess",
@@ -756,32 +888,6 @@ window.LATEST = {
    "seen": "2026-12-20"
   },
   {
-   "id": "cnrs-UMR7263-KHEBOU-065",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "PhD Candidate (M/F)",
-   "org": "Institut méditerranéen de biodiversité et d'écologie marine et continentale",
-   "place": "MARSEILLE 05, Bouches-du-Rhône, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7263-KHEBOU-065/Default.aspx?lang=EN",
-   "seen": "2026-12-20"
-  },
-  {
-   "id": "cnrs-UMR8181-OLIMEN-005",
-   "source": "cnrs",
-   "kind": "phd",
-   "title": "M/F PhD thesis -Chemistry of oxide Materials",
-   "org": "Unité de Catalyse et de Chimie du Solide",
-   "place": "VILLENEUVE D ASCQ, Nord, France",
-   "field": "36 months",
-   "posted": "",
-   "deadline": "",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8181-OLIMEN-005/Default.aspx?lang=EN",
-   "seen": "2026-12-20"
-  },
-  {
    "id": "cnrs-UPR3572-HELDUM-001",
    "source": "cnrs",
    "kind": "phd",
@@ -1211,19 +1317,6 @@ window.LATEST = {
    "seen": "2026-12-19"
   },
   {
-   "id": "eur-488774",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD Position Structured Expert Judgment for Early Decision Making in Health Technology Assessment",
-   "org": "Delft University of Technology via AcademicTransfer",
-   "place": "Netherlands",
-   "field": "Economics",
-   "posted": "2026-12-19",
-   "deadline": "2027-01-01",
-   "url": "https://euraxess.ec.europa.eu/jobs/488774",
-   "seen": "2026-12-19"
-  },
-  {
    "id": "eur-488775",
    "source": "euraxess",
    "kind": "phd",
@@ -1481,84 +1574,6 @@ window.LATEST = {
    "posted": "2026-12-15",
    "deadline": "2027-01-24",
    "url": "https://euraxess.ec.europa.eu/jobs/487602",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487591",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships",
-   "org": "NTNU Norwegian University of Science and Technology",
-   "place": "Norway",
-   "field": "Engineering",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-08",
-   "url": "https://euraxess.ec.europa.eu/jobs/487591",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487597",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "15 PhD Positions in Metabolism and Metabolic Disease within the MEDIculous REMeDy MSCA Doctoral Network",
-   "org": "International Helmholtz Research School for Diabetes",
-   "place": "Germany",
-   "field": "Biological sciences",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-10",
-   "url": "https://euraxess.ec.europa.eu/jobs/487597",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487578",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "PhD candidate in Biomedicine (Vascular Cell Biology) (PRED260403122026) (Dra. Ana Paula Villela Dantas)",
-   "org": "Universitat de Barcelona",
-   "place": "Spain",
-   "field": "Biological sciences",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-11",
-   "url": "https://euraxess.ec.europa.eu/jobs/487578",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487573",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Call for applications for the position of Predoctoral Researcher for the AETHER Project.",
-   "org": "Fundació Institut d'Estudis Espacials de Catalunya",
-   "place": "Spain",
-   "field": "Engineering",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-11",
-   "url": "https://euraxess.ec.europa.eu/jobs/487573",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487420",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Doctoral student in archaeology",
-   "org": "Talentech",
-   "place": "Sweden",
-   "field": "First Stage Researcher (R1)",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-14",
-   "url": "https://euraxess.ec.europa.eu/jobs/487420",
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "eur-487421",
-   "source": "euraxess",
-   "kind": "phd",
-   "title": "Doctoral student in history",
-   "org": "Talentech",
-   "place": "Sweden",
-   "field": "History",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-14",
-   "url": "https://euraxess.ec.europa.eu/jobs/487421",
    "seen": "2026-12-16"
   }
  ]
